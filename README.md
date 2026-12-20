@@ -1,167 +1,37 @@
-# Hi, I'm Absar Ali 
+# Hi, I'm Khawaja Absar Ali 👋
 
-### Software Engineering Student & Developer
+**Software Engineering student · Web developer · Open-source learner**
 
-I'm a Software Engineering student focused on building practical software, modern web applications, and AI-powered products.
+I build responsive websites and practical applications with experience in WordPress, Shopify and modern web development. I'm studying BS Software Engineering (2025–2029) at the University of Azad Jammu & Kashmir, with a growing focus on C++, algorithms and reliable software design.
 
-I enjoy turning ideas into functional, clean, and scalable digital experiences from websites and web applications to SaaS MVPs and mobile applications.
+[Portfolio](https://personal-potfolio-mu.vercel.app/) · [Public repositories](https://github.com/khabsarali?tab=repositories)
 
----
+## Selected public projects
 
-## 👨‍💻 About Me
+| Project | What you'll find |
+| --- | --- |
+| [SkyLink Airline Reservation System](https://github.com/khabsarali/SkyLink-Airline-Reservation-System) | C++17 OOP architecture, reservation logic, file persistence and browser-based UI |
+| [Data Structures & Algorithms](https://github.com/khabsarali/Data-Structure-Algorithm) | Seven C++ labs covering arrays, searching and linked lists |
+| [Object-Oriented Programming](https://github.com/khabsarali/Object-Oriented-Programming-CPP) | Thirteen labs exploring encapsulation, inheritance, polymorphism and templates |
+| [Software Design & Architecture](https://github.com/khabsarali/Software-Design-and-Architecture) | Domain modeling, UML diagrams and software design coursework |
+| [Programming Fundamentals](https://github.com/khabsarali/Programming-Fundamental-Cpp) | Early C++ exercises and problem-solving practice |
 
-* 🎓 BS Software Engineering student at **University of Azad Jammu & Kashmir**
-* 💻 Focused on **Software Engineering, Web Development & Problem Solving**
-* 🌐 Experienced in building websites and web applications for local and international clients
-* ⚡ Currently strengthening my foundation in **C++, Data Structures & Algorithms**
-* 🤖 Exploring **Machine Learning and AI-powered applications**
-* 📱 Learning and building with **React Native / Expo**
-* 🛠️ Building projects with modern development tools and AI-assisted workflows
-* 🌍 Interested in remote software development and freelance opportunities
+## Technical toolbox
 
----
+- **Web & commerce:** HTML, CSS, JavaScript, TypeScript, React, WordPress, Shopify, WooCommerce
+- **Application development:** Next.js, Node.js, Supabase, PostgreSQL, React Native / Expo
+- **Engineering foundations:** C++, data structures, OOP, UML, Git and testing
+- **Tools:** VS Code, GitHub, Vercel, Figma
 
-## 🧰 Tech Stack
+## What I'm working toward
 
-### Languages
+- Improving algorithmic problem solving and software architecture fundamentals.
+- Making educational projects reproducible with clear documentation and tests.
+- Contributing useful fixes and documentation to open-source projects.
+- Supporting my university's Engineering Nexus community as a team lead.
 
-`C++` `JavaScript` `TypeScript` `HTML` `CSS` `SQL`
+## Let's collaborate
 
-### Frontend
+I'm interested in remote internships, junior development opportunities and meaningful open-source collaboration, particularly in web development and software engineering.
 
-`React` `Next.js` `Tailwind CSS`
-
-### Backend & Database
-
-`Node.js` `Express.js` `Supabase` `PostgreSQL`
-
-### CMS & E-Commerce
-
-`WordPress` `Elementor` `Shopify` `WooCommerce`
-
-### Mobile
-
-`React Native` `Expo`
-
-### Tools & Platforms
-
-`Git` `GitHub` `VS Code` `Vercel` `Figma`
-
-### AI Development
-
-`Claude Code` `Lovable` `Replit` `Base44`
-
----
-
-## 🚀 What I'm Working On
-
-I'm currently focused on becoming a stronger software engineer while building real-world projects.
-
-### Current Learning Path
-
-**C++ → Data Structures & Algorithms → Software Engineering → Machine Learning**
-
-Alongside my studies, I'm continuing to build:
-
-* 🌐 Modern web applications
-* 📱 Mobile applications
-* 🤖 AI-powered applications
-* ☁️ SaaS MVPs
-* 🧩 Database-driven systems
-* 🎨 Modern UI/UX experiences
-
----
-
-## 💼 Development Experience
-
-I've worked on a variety of projects involving:
-
-* Business websites
-* E-commerce platforms
-* SaaS products
-* Web applications
-* Client dashboards
-* Student/class management systems
-* AI-powered applications
-* Responsive frontend interfaces
-* API and database integrations
-* Deployment and production optimization
-
-My approach is simple:
-
-> **Understand the problem → Build the solution → Test it → Improve it → Ship it**
-
----
-
-## 📌 Featured Projects
-
-Some of the projects I've worked on include:
-
-### 🌐 Business & Client Websites
-
-* **AL SYEDI** — International trading and export website
-* **24Seven MSP** — Managed IT services website
-* **CTW / City Tire & Windshield** — Towing and roadside assistance platform
-* **TheCodeUp** — IT services and development company website
-* **Cortex Crew** — Software development and technology project
-
-### 🎓 Student Projects
-
-* **SE Nexus** — Class management and academic information platform
-* **OOP Airline Reservation System** — C++ based academic project
-
----
-
-## 📚 Currently Learning
-
-```text
-C++
- └── Data Structures & Algorithms
-      └── Problem Solving
-           └── Software Engineering
-                └── Machine Learning
-```
-
-I'm also improving my understanding of:
-
-* Object-Oriented Programming
-* Algorithms & Data Structures
-* Databases
-* APIs
-* System design fundamentals
-* Git & GitHub workflows
-* Cloud deployment
-* Mobile development
-* AI-assisted software development
-
----
-
-## 🎯 Goals
-
-My long-term goal is to become a well-rounded software engineer capable of:
-
-* Building reliable software
-* Designing scalable applications
-* Solving complex technical problems
-* Working across frontend and backend systems
-* Developing intelligent applications with AI/ML
-* Contributing to meaningful open-source and real-world projects
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in:
-
-* Software development
-* Open-source projects
-* Freelance opportunities
-* Collaborations
-* Interesting technical ideas
-* Learning from other developers
-
----
-
-### 💡 Build. Learn. Improve.
-
-> **Code with purpose. Build with curiosity. Keep improving.**
+**Build with purpose. Learn continuously. Ship thoughtfully.**
